@@ -1,0 +1,3 @@
+mappy==2.31
+biopython==1.87
+# External (not pip): DIAMOND >=2.2 (e.g. `brew install diamond`) for protein annotation.

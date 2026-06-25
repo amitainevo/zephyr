@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated / large data outputs
+*.gz
+*.dmnd
+*.pdb
+*.fasta
+*.fa
+*.faa
+*.tsv
+*.log
+
+# Local tooling
+.claude/settings.local.json
